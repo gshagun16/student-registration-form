@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Student Registration Form </title>
+</head>
+<body>
+    <h1> Registation Form </h1>
+    <form action="/action.php">
+        <input type="text" placeholder="username">
+        <br><br>
+        <input type="password" placeholder="password">
+        <br><br> 
+        <hr>
+        <h2> Year </h2>
+        <label for="year1">
+        <input type="radio" value="1st Year" name="Year" id="year1"> 1st Year
+        </label><br>
+        <label for="year2">
+        <input type="radio" value="2nd Year" name="Year" id="year2"> 2nd Year
+        </label><br>
+        <label for="year3">
+        <input type="radio" value="3rd Year" name="Year" id="year3"> 3rd Year
+        </label><br>
+        <label for="year4">
+        <input type="radio" value="4th Year" name="Year" id="year4"> 4th Year
+        </label><br>
+        
+        <br><hr>
+        <h2> Branch </h2>
+        <label for="branch1">
+        <input type="radio" value="Computer Engineering" name="Branch" id="branch1"> 
+        Computer Engineering
+        </label><br>
+        <label for="branch2">
+        <input type="radio" value="Computer Science" name="Branch" id="branch2"> 
+        Computer Science
+        </label><br>
+        <label for="branch3">
+        <input type="radio" value="AI" name="Branch" id="branch3">
+         AI
+        </label><br>
+        <label for="branch4">
+        <input type="radio" value="Data Science" name="Branch" id="branch4"> 
+        Data Science
+        </label><br>
+        <label for="branch5">
+        <input type="radio" value="ECE" name="Branch" id="branch5"> 
+        ECE 
+        </label><br>
+        <hr>
+
+        <h2> Graduation </h2>
+        <select name ="Year">
+            <option value="2027">2027</option>
+            <option value="2028">2028</option>
+            <option value="2029">2029</option>
+            <option value="2030">2030</option>
+        </select>
+        <hr>
+        
+        <h2> Coding Langauage </h2>
+        <label for="Python">
+            <input type ="checkbox" value="Python" name="subject" id="lang1">Python 
+        </label><br>
+        <label for="Java">
+            <input type ="checkbox" value="Java" name="subject" id="lang2">Java 
+        </label><br>
+        <label for="C">
+            <input type ="checkbox" value="C" name="subject" id="lang3">C 
+        </label><br>
+        <label for="C++">
+            <input type ="checkbox" value="C++" name="subject" id="lang4">C++ 
+        </label><br>
+        <hr>
+
+        <h2> City </h2>
+        <select name ="city">
+            <option value="Pune">Pune</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Bangalore">Bangalore</option>
+        </select>
+        <hr><br>
+
+        <textarea name="feedback" id="101" placeholder="Please Give Your Valuable Feedback here" rows="5"></textarea>
+        <br> 
+        <input type="submit" value="submit">
+        <br><br>
+        <input type="reset" value="reset">
+
+
+    </form>
+
+</body>
+</html>
